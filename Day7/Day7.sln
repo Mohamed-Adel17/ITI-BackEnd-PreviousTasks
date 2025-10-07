@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DB_Connection_Console", "DB_Connection_Console\DB_Connection_Console.csproj", "{346E6350-17DA-4A05-83A0-D82D77CBB07A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DB_Connection_WinForms", "DB_Connection_WinForms\DB_Connection_WinForms.csproj", "{734031B5-4742-4B85-8A82-6C9DEBE2BBEC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{346E6350-17DA-4A05-83A0-D82D77CBB07A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{346E6350-17DA-4A05-83A0-D82D77CBB07A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{346E6350-17DA-4A05-83A0-D82D77CBB07A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{346E6350-17DA-4A05-83A0-D82D77CBB07A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{734031B5-4742-4B85-8A82-6C9DEBE2BBEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{734031B5-4742-4B85-8A82-6C9DEBE2BBEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{734031B5-4742-4B85-8A82-6C9DEBE2BBEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{734031B5-4742-4B85-8A82-6C9DEBE2BBEC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {353DF4A1-B348-4FBE-8C52-100807D4F385}
+	EndGlobalSection
+EndGlobal
